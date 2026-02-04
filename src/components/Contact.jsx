@@ -15,10 +15,10 @@ function Contact() {
 
     emailjs
       .sendForm(
-            "service_01vyjwt", // ✅ SERVICE ID
-           "template_qd354dh", // ✅ TEMPLATE ID
+            , // ✅ SERVICE ID
+           "", // ✅ TEMPLATE ID
         form.current,
-           "Cv4FPiCnBczM1Kcp9" // ✅ PUBLIC KEY
+           "" // ✅ PUBLIC KEY
       )
       .then(
         () => {
